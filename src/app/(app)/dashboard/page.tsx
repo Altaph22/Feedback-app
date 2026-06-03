@@ -162,9 +162,9 @@ const Page = () => {
         </div>
       </div>
 
-      <div className="mb-4">
+      <div key="switch-hydration-wrapper" className="mb-4">
         <Switch
-          {...register('acceptMessages')}
+          // {...register('acceptMessages')}
           checked={acceptMessages}
           onCheckedChange={handleSwitchChange}
           disabled={isSwitchLoading}

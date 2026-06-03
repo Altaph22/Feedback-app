@@ -1,5 +1,5 @@
 {
-  "name": "Feedback-app",
+  "name": "feedback-app",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -29,7 +29,7 @@
     "embla-carousel-react": "^8.5.1",
     "glob": "^11.0.0",
     "lucide-react": "^0.460.0",
-    "mongoose": "^8.6.3",
+    "mongoose": "^8.24.0",
     "next": "14.2.13",
     "next-auth": "^4.24.8",
     "openai": "^4.72.0",
